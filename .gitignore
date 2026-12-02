@@ -1,0 +1,13 @@
+build/
+# rodi's own files (art tools, the game's pictures, the extras): never committed
+private/
+__pycache__/
+*.pyc
+.DS_Store
+*.vpk
+# ...except each release's VPK, which the auto-updater downloads (src/updater.c)
+!release/fallingfred.vpk
+# game files are never committed
+*.so
+*.apk
+*.ipa
